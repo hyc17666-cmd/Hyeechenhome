@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-16T06:57:09+08:00",
+  "generated_at": "2026-12-16T07:51:43+08:00",
   "timezone": "Asia/Shanghai",
   "latest_paper_date": "2026-12-16",
   "keep_days": 30,
-  "total": 4867,
+  "total": 5009,
   "sources_status": [
     {
       "source_key": "people",
       "source_name": "人民日报",
       "status": "ok",
-      "paper_date": "2026-12-15",
+      "paper_date": "2026-12-16",
       "issue": null,
-      "count": 77,
+      "count": 62,
       "error": null
     },
     {
       "source_key": "guangming",
       "source_name": "光明日报",
       "status": "ok",
-      "paper_date": "2026-12-15",
+      "paper_date": "2026-12-16",
       "issue": null,
-      "count": 73,
+      "count": 80,
       "error": null
     },
     {
@@ -44,6 +44,1994 @@
   ],
   "articles": [
     {
+      "id": "50ee98e3ec81749c",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 1,
+      "position": 41,
+      "section": "要闻",
+      "issue": null,
+      "title": "习近平继续出席二十国集团领导人第二十一次峰会",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196866.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "68ec4482880672fb",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 1,
+      "position": 42,
+      "section": "要闻",
+      "issue": null,
+      "title": "习近平会见法国总统马克龙",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196867.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "417c1219ea8650cd",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 1,
+      "position": 43,
+      "section": "要闻",
+      "issue": null,
+      "title": "习近平会见英国首相伯纳姆",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196868.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "ccac60be41ccabc5",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 1,
+      "position": 44,
+      "section": "要闻",
+      "issue": null,
+      "title": "扎扎实实建设现代化产业体系",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196869.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "75242fd8697a530c",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 1,
+      "position": 45,
+      "section": "要闻",
+      "issue": null,
+      "title": "信仰如炬，映照青春征程",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196870.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "b921fa695932d01b",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 2,
+      "position": 41,
+      "section": "要闻",
+      "issue": null,
+      "title": "加强全球能源合作 共创清洁美丽世界",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196871.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "18db5ef2692013a3",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 2,
+      "position": 42,
+      "section": "要闻",
+      "issue": null,
+      "title": "让创新造福全人类",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196872.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "81d8ed6e876bf101",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 2,
+      "position": 43,
+      "section": "要闻",
+      "issue": null,
+      "title": "共享中国机遇 实现共同繁荣",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196873.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "bb5f3ab5b929b232",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 2,
+      "position": 44,
+      "section": "要闻",
+      "issue": null,
+      "title": "在迈阿密，感受中国分量（记者手记）",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196874.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "db01647e9d3c0d6d",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 2,
+      "position": 45,
+      "section": "要闻",
+      "issue": null,
+      "title": "“未来建立在信任、互补与共同利益之上”",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196875.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "3a6b6c9c501d1111",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 2,
+      "position": 46,
+      "section": "要闻",
+      "issue": null,
+      "title": "经济全球化仍是时代大势（国际论坛）",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196876.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "ae8a13478180981b",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 2,
+      "position": 47,
+      "section": "要闻",
+      "issue": null,
+      "title": "“2026中国中东欧政党对话”举行",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196877.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "6408dd24e6a082e7",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 2,
+      "position": 48,
+      "section": "要闻",
+      "issue": null,
+      "title": "中国与贸发会议联合发布报告回顾展望G20贸易投资",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196878.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "a1a1c166eadd7e39",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 3,
+      "position": 41,
+      "section": "要闻",
+      "issue": null,
+      "title": "公布《生产安全事故隐患排查治理条例》",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196859.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "10ce89507327edf4",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 3,
+      "position": 42,
+      "section": "要闻",
+      "issue": null,
+      "title": "赵乐际对阿尔及利亚进行正式友好访问",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196860.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "0764cef261ba2ef4",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 3,
+      "position": 43,
+      "section": "要闻",
+      "issue": null,
+      "title": "民主党派、无党派人士“四新”、“三好”评选表彰大会在京召开",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196861.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "674ceeb37d7ff5a6",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 3,
+      "position": 44,
+      "section": "要闻",
+      "issue": null,
+      "title": "高质量完成第四次全国农业普查任务",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196862.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "53c8bcbdcf51af25",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 3,
+      "position": 45,
+      "section": "要闻",
+      "issue": null,
+      "title": "加强民生保障，促进共同富裕",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196863.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "c60d2ed9cef2ca40",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 3,
+      "position": 46,
+      "section": "要闻",
+      "issue": null,
+      "title": "实现全年预期目标任务有较好基础条件（权威发布）",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196864.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "911c722857186462",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 3,
+      "position": 47,
+      "section": "要闻",
+      "issue": null,
+      "title": "图片报道",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196865.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "abcd109606ec1177",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 4,
+      "position": 41,
+      "section": "要闻",
+      "issue": null,
+      "title": "学习贯彻党的二十届五中全会精神中央宣讲团在香港宣讲（学习贯彻党的二十届五中全会精神）",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196879.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "6f0773f6a3ae4a5b",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 4,
+      "position": 42,
+      "section": "要闻",
+      "issue": null,
+      "title": "持之以恒推进全面从严管党治检 履行好国家法律监督机关职责（权威访谈·学习贯彻党的二十届五中全会精神）",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196880.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "84ec33c697a15070",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 5,
+      "position": 41,
+      "section": "评论",
+      "issue": null,
+      "title": "未来，在“携手时刻”展开（评论员观察）",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196805.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "c4c429aa5e2e9ff8",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 5,
+      "position": 42,
+      "section": "评论",
+      "issue": null,
+      "title": "公交专用道里的精细治理（人民时评）",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196806.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "9044b70010a36f73",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 5,
+      "position": 43,
+      "section": "评论",
+      "issue": null,
+      "title": "仁者为何乐水（金台随笔）",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196807.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "c20b3904a92afdcc",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 5,
+      "position": 45,
+      "section": "评论",
+      "issue": null,
+      "title": "AI创作不能乱改经典（纵横）",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196809.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "a91066257fd05698",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 5,
+      "position": 46,
+      "section": "评论",
+      "issue": null,
+      "title": "就业指导功在平时（来论）",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196810.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "c569e47a3725bb2e",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 5,
+      "position": 47,
+      "section": "评论",
+      "issue": null,
+      "title": "莫以加班论担当（来论）",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196811.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "feeb88de8f203055",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 6,
+      "position": 41,
+      "section": "要闻",
+      "issue": null,
+      "title": "关于表彰第一届民主党派、无党派人士“四新”、“三好”先进集体、先进个人、履职尽责优秀成果的决定",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196813.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "5606b25b3beadf7a",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 6,
+      "position": 42,
+      "section": "要闻",
+      "issue": null,
+      "title": "第一届民主党派、无党派人士“四新”、“三好”评选表彰活动表彰名单",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196814.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "7c967acf92de1362",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 6,
+      "position": 43,
+      "section": "要闻",
+      "issue": null,
+      "title": "在新征程上奋力争先、建功立业",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196815.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "901a391e590b3426",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 6,
+      "position": 44,
+      "section": "要闻",
+      "issue": null,
+      "title": "牢记嘱托，勇担使命 为推进中国式现代化凝心聚力",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196816.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "b2875f4c7b166173",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 7,
+      "position": 41,
+      "section": "要闻",
+      "issue": null,
+      "title": "“住到安置点，心里踏实多了”（在现场）",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196817.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "9b416e13d080f873",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 7,
+      "position": 43,
+      "section": "要闻",
+      "issue": null,
+      "title": "备战大冬会 “电”亮冰雪梦 国网吉林电力为长春2027第33届世界大学生冬季运动会提供坚强电力保障",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196819.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "122d38d4ec2941ef",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 9,
+      "position": 41,
+      "section": "理论",
+      "issue": null,
+      "title": "加快农业农村现代化 扎实推进乡村全面振兴（深入学习贯彻习近平新时代中国特色社会主义思想）",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196821.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "0d0c9f6af8bbc071",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 9,
+      "position": 42,
+      "section": "理论",
+      "issue": null,
+      "title": "青年需要涵养“自找苦吃”的精气神（思想纵横）",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196822.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "e80affb383f71a2f",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 9,
+      "position": 43,
+      "section": "理论",
+      "issue": null,
+      "title": "推动全球非传统安全治理走深走实（治理之道）",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196823.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "b7258e192361f082",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 10,
+      "position": 41,
+      "section": "要闻",
+      "issue": null,
+      "title": "以创新赋能增长 以合作促进发展",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196824.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "bb451cf542fda68a",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 10,
+      "position": 42,
+      "section": "要闻",
+      "issue": null,
+      "title": "中国为全球水治理持续贡献智慧和方案",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196825.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "90e7b4c7307e36c0",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 10,
+      "position": 43,
+      "section": "要闻",
+      "issue": null,
+      "title": "建设银行福建省分行凝心聚力服务新福建建设",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196826.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "2caf3d5d31014e43",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 11,
+      "position": 41,
+      "section": "要闻",
+      "issue": null,
+      "title": "逐梦冰雪 青春飞扬",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196773.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "4261f34073ec4847",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 11,
+      "position": 42,
+      "section": "要闻",
+      "issue": null,
+      "title": "台盟十一届五中全会在京召开",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196774.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "5cd1997720759b22",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 11,
+      "position": 43,
+      "section": "要闻",
+      "issue": null,
+      "title": "金融支持实体经济，要跳出“单一看贷款”（经济时评）",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196775.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "0261595a279c0b4f",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 11,
+      "position": 44,
+      "section": "要闻",
+      "issue": null,
+      "title": "南昌市青云谱区 以文旅融合书写“魅力之城”建设篇章",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196776.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "32104e5764980803",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 13,
+      "position": 41,
+      "section": "文化",
+      "issue": null,
+      "title": "笔墨记录时代 文艺映照山河（文化强国名家谈·讴歌时代、书写人民）",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196779.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "b1a6101536e7aa0e",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 13,
+      "position": 42,
+      "section": "文化",
+      "issue": null,
+      "title": "2026中国新媒体大会在杭州开幕",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196780.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "ab38d5cddea98554",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 13,
+      "position": 43,
+      "section": "文化",
+      "issue": null,
+      "title": "陕西出台蜀道保护条例",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196781.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "b651a6a1c9ea1581",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 13,
+      "position": 44,
+      "section": "文化",
+      "issue": null,
+      "title": "山西定制“全科人才”支持基层文保",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196782.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "6b71b3be4befc604",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 13,
+      "position": 45,
+      "section": "文化",
+      "issue": null,
+      "title": "法治赋能协同治理 守护密云水库碧水安澜",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196783.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "5c0d49823a18352c",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 14,
+      "position": 41,
+      "section": "文件",
+      "issue": null,
+      "title": "生产安全事故隐患排查治理条例",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196785.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "b797269ac96c845b",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 17,
+      "position": 41,
+      "section": "消费",
+      "issue": null,
+      "title": "特意“留”了13万亩沙漠，为啥？（商海观潮）",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196788.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "1a8cb0d8648cfa13",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 17,
+      "position": 42,
+      "section": "消费",
+      "issue": null,
+      "title": "一张AI账单，折射人工智能消费新趋势（新视窗）",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196789.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "0b1c7bdd0ddddd9c",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 17,
+      "position": 43,
+      "section": "消费",
+      "issue": null,
+      "title": "这头牛有点“倔”（文物里的潮生活）",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196790.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "256aaca2002ca636",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 18,
+      "position": 41,
+      "section": "产经",
+      "issue": null,
+      "title": "在产业结构变化中强信心（每周经济评论）",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196792.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "5c0b672bd4711352",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 18,
+      "position": 42,
+      "section": "产经",
+      "issue": null,
+      "title": "聚算成网 随取随用（产经视野·聚焦“六张网”）",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196793.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "51e29ea84ae226c9",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 18,
+      "position": 43,
+      "section": "产经",
+      "issue": null,
+      "title": "这座印染园区污水“零直排”（产经新动态）",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196794.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "1b3b3ed74dc1db78",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 20,
+      "position": 41,
+      "section": "副刊",
+      "issue": null,
+      "title": "孙犁与扁豆（寻访）",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196797.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "ae38a1c58377f5e4",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 20,
+      "position": 42,
+      "section": "副刊",
+      "issue": null,
+      "title": "记忆住何处（文思）",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196798.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "5d48e8517a999e20",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 20,
+      "position": 43,
+      "section": "副刊",
+      "issue": null,
+      "title": "熬夜写作者的辩白",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196799.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "dcca075764618da0",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 20,
+      "position": 45,
+      "section": "副刊",
+      "issue": null,
+      "title": "树叶的门",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196801.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "5d2556845d9f931c",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 20,
+      "position": 46,
+      "section": "副刊",
+      "issue": null,
+      "title": "梯 子（小小说）",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196802.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "c5a0f953bfed1b2d",
+      "source_key": "people",
+      "source_name": "人民日报",
+      "source_order": 1,
+      "paper_date": "2026-12-16",
+      "page": 20,
+      "position": 47,
+      "section": "副刊",
+      "issue": null,
+      "title": "成都的冬",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/16/content_30196803.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "acd83349044b0491",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 1,
+      "position": 38,
+      "section": "头版",
+      "issue": null,
+      "title": "习近平继续出席二十国集团领导人第二十一次峰会",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33142.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "6a0d4fd2ed5176c7",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 1,
+      "position": 39,
+      "section": "头版",
+      "issue": null,
+      "title": "习近平会见法国总统马克龙",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33143.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "4d98d08edb930ef6",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 1,
+      "position": 40,
+      "section": "头版",
+      "issue": null,
+      "title": "习近平会见英国首相伯纳姆",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33144.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "898e45d90db90d29",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 1,
+      "position": 41,
+      "section": "头版",
+      "issue": null,
+      "title": "扎扎实实建设现代化产业体系",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33145.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "8cb0af8567aa3bf2",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 1,
+      "position": 42,
+      "section": "头版",
+      "issue": null,
+      "title": "“把思想政治工作贯穿教育教学全过程”",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33146.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "80dc257bc76d50e9",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 2,
+      "position": 40,
+      "section": "要闻",
+      "issue": null,
+      "title": "加强全球能源合作 共创清洁美丽世界",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33138.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "4934edc778384860",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 2,
+      "position": 41,
+      "section": "要闻",
+      "issue": null,
+      "title": "让创新造福全人类",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33139.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "ec48a8352d60fb2c",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 2,
+      "position": 42,
+      "section": "要闻",
+      "issue": null,
+      "title": "习近平主席在G20峰会深刻阐释“中国机遇”",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33140.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "c56fc03c0996435e",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 2,
+      "position": 43,
+      "section": "要闻",
+      "issue": null,
+      "title": "加强民生保障，促进共同富裕",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33141.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "5ee63f33873d7f0b",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 3,
+      "position": 40,
+      "section": "要闻",
+      "issue": null,
+      "title": "公布《生产安全事故隐患排查治理条例》",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33087.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "22c40f3c14c9dfa4",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 3,
+      "position": 41,
+      "section": "要闻",
+      "issue": null,
+      "title": "赵乐际对阿尔及利亚进行正式友好访问",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33088.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "9cb6e5fdeab051f0",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 3,
+      "position": 42,
+      "section": "要闻",
+      "issue": null,
+      "title": "民主党派、无党派人士“四新”、“三好”评选表彰大会在京召开",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33089.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "5abf0be87f6687c3",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 3,
+      "position": 43,
+      "section": "要闻",
+      "issue": null,
+      "title": "学习贯彻党的二十届五中全会精神中央宣讲团在香港宣讲",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33090.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "7a473bf19fc8bbbe",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 3,
+      "position": 44,
+      "section": "要闻",
+      "issue": null,
+      "title": "台盟十一届五中全会在京召开",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33091.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "b801b6bf8a841dc5",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 3,
+      "position": 45,
+      "section": "要闻",
+      "issue": null,
+      "title": "我国完成3.5万余公里高速公路风险地图绘制",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33092.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "1c8ad5ec1e9ee495",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 3,
+      "position": 46,
+      "section": "要闻",
+      "issue": null,
+      "title": "安徽舒城：“暖新清单”彰显城市温度",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33093.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "03283ae484b94891",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 3,
+      "position": 47,
+      "section": "要闻",
+      "issue": null,
+      "title": "渝万高铁进入试运行阶段",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33094.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "fbacde5eee3e5d2b",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 4,
+      "position": 40,
+      "section": "综合新闻",
+      "issue": null,
+      "title": "11月份经济运行向新向优态势明显",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33095.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "17fde0ace536a299",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 4,
+      "position": 41,
+      "section": "综合新闻",
+      "issue": null,
+      "title": "2026中国新媒体大会聚焦新闻战线变革创新",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33096.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "32b32cf6e9918fff",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 4,
+      "position": 42,
+      "section": "综合新闻",
+      "issue": null,
+      "title": "冬樱盛开",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33097.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "44608f6b5a1c4650",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 4,
+      "position": 43,
+      "section": "综合新闻",
+      "issue": null,
+      "title": "“核心价值观百场讲坛”第176场在湖北武汉举办",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33098.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "ad9ad1fdb6cfcdd8",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 4,
+      "position": 44,
+      "section": "综合新闻",
+      "issue": null,
+      "title": "认识与践行体育道德风尚",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33099.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "8a6fbb1e1d54bae5",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 4,
+      "position": 45,
+      "section": "综合新闻",
+      "issue": null,
+      "title": "弘扬体育道德风尚 推动体育高质量发展",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33100.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "97e52fbf71a0d820",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 5,
+      "position": 40,
+      "section": "红船初心专刊（总第1998期）",
+      "issue": null,
+      "title": "广东省南岗河：百米河滩，顺应自然",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33124.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "81304580eaee6b80",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 5,
+      "position": 41,
+      "section": "红船初心专刊（总第1998期）",
+      "issue": null,
+      "title": "湖北省柏临河：从“靠河不见河”到“家门口的会客厅”",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33125.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "9d7da82afb7ca6ba",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 5,
+      "position": 42,
+      "section": "红船初心专刊（总第1998期）",
+      "issue": null,
+      "title": "在生态修复中助力转型发展向绿向新",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33126.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "986bc7933f2978da",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 6,
+      "position": 40,
+      "section": "学习贯彻习近平新时代中国特色社会主义思想专刊",
+      "issue": null,
+      "title": "为构建文化遗产大保护格局提供有力法律支撑",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33109.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "25ee6965eaf09539",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 6,
+      "position": 41,
+      "section": "学习贯彻习近平新时代中国特色社会主义思想专刊",
+      "issue": null,
+      "title": "系统推进非物质文化遗产保护传承",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33110.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "68421023394fa1d5",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 7,
+      "position": 40,
+      "section": "要闻",
+      "issue": null,
+      "title": "关于表彰第一届民主党派、无党派人士“四新”、“三好”先进集体、先进个人、履职尽责优秀成果的决定",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33063.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "750677827190236e",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 7,
+      "position": 41,
+      "section": "要闻",
+      "issue": null,
+      "title": "第一届民主党派、无党派人士“四新”、“三好”评选表彰活动表彰名单",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33064.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "d9fe40bc818a5a45",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 7,
+      "position": 42,
+      "section": "要闻",
+      "issue": null,
+      "title": "始终同中国共产党想在一起、站在一起、干在一起",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33065.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "814dc01cfefea4e4",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 7,
+      "position": 43,
+      "section": "要闻",
+      "issue": null,
+      "title": "牢记嘱托，勇担使命 为推进中国式现代化凝心聚力",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33066.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "2822945e54b215b9",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 8,
+      "position": 40,
+      "section": "要闻",
+      "issue": null,
+      "title": "续写中美友好的青春故事",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33130.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "0114cc2078f1b6bd",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 8,
+      "position": 41,
+      "section": "要闻",
+      "issue": null,
+      "title": "济宁学院经济管理学院：产教协同 赛创融合 数智赋能 培养“新商科”应用型人才",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33131.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "1134293a3d051b33",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 8,
+      "position": 42,
+      "section": "要闻",
+      "issue": null,
+      "title": "浙江经贸职业技术学院：筑基·拓市·赋能 让“风味钱塘”“有名”更“有路”",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33132.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "9da73d56badfd511",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 9,
+      "position": 40,
+      "section": "教科新闻",
+      "issue": null,
+      "title": "7742.5米！“海牛Ⅲ号”刷新深海钻探世界纪录",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33082.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "c870bdd4a5ddccab",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 9,
+      "position": 41,
+      "section": "教科新闻",
+      "issue": null,
+      "title": "华南理工大学图书馆：传承文脉 创新服务",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33083.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "c3c696f520923edf",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 9,
+      "position": 42,
+      "section": "教科新闻",
+      "issue": null,
+      "title": "长春大冬会共设置12个项目97个小项",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33084.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "e6291d79422a272e",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 9,
+      "position": 43,
+      "section": "教科新闻",
+      "issue": null,
+      "title": "第十七届四川电视节开幕",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33085.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "3ae02cd5855395fe",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 9,
+      "position": 44,
+      "section": "教科新闻",
+      "issue": null,
+      "title": "南昌航空大学：深耕“六度”育人范式 厚植航空报国底色",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33086.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "e146ca4e2ccd1c17",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 10,
+      "position": 40,
+      "section": "综合新闻",
+      "issue": null,
+      "title": "全国耕地灌溉面积超11亿亩",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33071.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "7368ff8e30c99c03",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 10,
+      "position": 41,
+      "section": "综合新闻",
+      "issue": null,
+      "title": "全国总工会下拨350万元救灾资金",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33072.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "d44dd41206c8f979",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 10,
+      "position": 42,
+      "section": "综合新闻",
+      "issue": null,
+      "title": "中国儿基会、中国妇基会携手爱心力量驰援甘肃地震灾区",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33073.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "ce0c55f5ad7b9d65",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 10,
+      "position": 43,
+      "section": "综合新闻",
+      "issue": null,
+      "title": "《企业所得税税前扣除凭证管理办法（征求意见稿）》向社会公开征求意见",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33074.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "cef4a74252375d64",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 10,
+      "position": 44,
+      "section": "综合新闻",
+      "issue": null,
+      "title": "各方物资持续运抵会宁地震灾区",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33075.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "386b2a2d80b4e2c3",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 10,
+      "position": 45,
+      "section": "综合新闻",
+      "issue": null,
+      "title": "今冬用电负荷创新高 电力供应平稳有序",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33076.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "f92a565dd42bd2a0",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 10,
+      "position": 46,
+      "section": "综合新闻",
+      "issue": null,
+      "title": "今年前11个月苏州外贸规模超4万亿元",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33077.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "7a1a07f4ace56696",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 10,
+      "position": 47,
+      "section": "综合新闻",
+      "issue": null,
+      "title": "海南中欧班列首发 将直达莫斯科",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33078.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "ca155f2d398c32bc",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 10,
+      "position": 48,
+      "section": "综合新闻",
+      "issue": null,
+      "title": "风雪无阻 守护万家灯火",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33079.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "0f5d1ad8f5f9fc2d",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 10,
+      "position": 49,
+      "section": "综合新闻",
+      "issue": null,
+      "title": "江西航空职业技术学院：红帆领航航空蓝 培根铸魂匠心红",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33080.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "49272b41973703d2",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 10,
+      "position": 50,
+      "section": "综合新闻",
+      "issue": null,
+      "title": "深圳技术大学城市交通与物流学院：党建擎旗聚合力 业务发展拓新局",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33081.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "31f4522d9a511222",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 11,
+      "position": 40,
+      "section": "评论",
+      "issue": null,
+      "title": "【光明论坛】从中华优秀传统文化中汲取养分涵养党性",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33133.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "c49ccfb30ff8655c",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 11,
+      "position": 41,
+      "section": "评论",
+      "issue": null,
+      "title": "【光明论坛】优化政策服务，助力港澳青年圆梦湾区",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33134.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "a2bd03d2a2a39cc4",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 11,
+      "position": 42,
+      "section": "评论",
+      "issue": null,
+      "title": "【光明时评】提升中小学生人工智能素养势在必行",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33135.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "02cc0a158520034d",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 11,
+      "position": 43,
+      "section": "评论",
+      "issue": null,
+      "title": "【光明时评】以系统思维挖掘科技消费潜能",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33136.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "48fc90cd98b54d41",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 11,
+      "position": 44,
+      "section": "评论",
+      "issue": null,
+      "title": "南京中医药大学人工智能学院：数智赋能 向新而行",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33137.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "ebeb4616add518d4",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 12,
+      "position": 40,
+      "section": "国际新闻",
+      "issue": null,
+      "title": "为建设开放型世界经济汇聚力量",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33116.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "9b7caa2388f10b09",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 12,
+      "position": 41,
+      "section": "国际新闻",
+      "issue": null,
+      "title": "应对变局挑战，共促国际发展合作转型",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33117.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "1e2a765008bce4b0",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 12,
+      "position": 42,
+      "section": "国际新闻",
+      "issue": null,
+      "title": "旅韩双胞胎大熊猫启程回国",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33118.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "e4b763046fbdbb6d",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 12,
+      "position": 43,
+      "section": "国际新闻",
+      "issue": null,
+      "title": "多国人士呼吁吸取二战教训 携手维护和平",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33119.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "d3bceabaafcf3354",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 12,
+      "position": 44,
+      "section": "国际新闻",
+      "issue": null,
+      "title": "湖北三峡职业技术大学：执绿向新 为区域发展蓄能",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33120.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "cc8771d541fb87f1",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 13,
+      "position": 40,
+      "section": "文艺评论周刊·视点",
+      "issue": null,
+      "title": "让文化馆的服务随时随地可享",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33059.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "32fb276246f5d7fe",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 13,
+      "position": 41,
+      "section": "文艺评论周刊·视点",
+      "issue": null,
+      "title": "文化传播须有情感体验与审美感知",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33060.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "5a394fd92fed9e67",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 13,
+      "position": 42,
+      "section": "文艺评论周刊·视点",
+      "issue": null,
+      "title": "过时节：各村轮流做东的江南民俗",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33061.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "4e6a2eb29d2eaacd",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 13,
+      "position": 43,
+      "section": "文艺评论周刊·视点",
+      "issue": null,
+      "title": "推翻“七声音阶外来说”",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33062.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "911a69954aa36c64",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 14,
+      "position": 40,
+      "section": "文艺评论周刊·文学",
+      "issue": null,
+      "title": "“深入生活”与“精耕细作”的辩证法",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33067.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "558d720fbe424dc5",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 14,
+      "position": 41,
+      "section": "文艺评论周刊·文学",
+      "issue": null,
+      "title": "实现从数量众多到质量上乘的跃迁",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33068.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "3ed4ce36bc701881",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 14,
+      "position": 42,
+      "section": "文艺评论周刊·文学",
+      "issue": null,
+      "title": "彰显真实书写的力量",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33069.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "44ab436b5a4a970e",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 14,
+      "position": 43,
+      "section": "文艺评论周刊·文学",
+      "issue": null,
+      "title": "性情与人格的坦诚流露",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33070.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "946358e27f6ec661",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 15,
+      "position": 40,
+      "section": "文艺评论周刊·影视",
+      "issue": null,
+      "title": "当演员有了数字分身",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33105.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "de31dc2632980018",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 15,
+      "position": 41,
+      "section": "文艺评论周刊·影视",
+      "issue": null,
+      "title": "分享食物的美味 见证更好生活的追求",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33106.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "2d7edc895fb3faae",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 15,
+      "position": 42,
+      "section": "文艺评论周刊·影视",
+      "issue": null,
+      "title": "《周末一起看电影》：“读懂”电影的文化力量",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33107.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "e73e1c560d2bca31",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 15,
+      "position": 43,
+      "section": "文艺评论周刊·影视",
+      "issue": null,
+      "title": "《谷雨》：现实主义底色上的类型化突围",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33108.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "a7ed2e19d6de9bbb",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 16,
+      "position": 40,
+      "section": "文艺评论周刊·舞台",
+      "issue": null,
+      "title": "不只“像”的拟态，更要“美”的共鸣",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33121.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "27923fe0f1d0b610",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 16,
+      "position": 41,
+      "section": "文艺评论周刊·舞台",
+      "issue": null,
+      "title": "在整体舞台关系中找到人物造型的准确位置",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33122.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "057024e6836c937b",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 16,
+      "position": 42,
+      "section": "文艺评论周刊·舞台",
+      "issue": null,
+      "title": "新编河北梆子《钟馗》缘何火爆出圈",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33123.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "d29b884af7a7b396",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 17,
+      "position": 38,
+      "section": "公告（中缝）",
+      "issue": null,
+      "title": "公告（10-11版中缝）",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33101.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "22fdaba7e78381e8",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 17,
+      "position": 39,
+      "section": "公告（中缝）",
+      "issue": null,
+      "title": "公告（14-15版中缝）",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33102.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "5da4b47d2d48add5",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 17,
+      "position": 40,
+      "section": "公告（中缝）",
+      "issue": null,
+      "title": "公告（13-16版中缝）",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33103.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
+      "id": "443fedf03ed6a9a1",
+      "source_key": "guangming",
+      "source_name": "光明日报",
+      "source_order": 2,
+      "paper_date": "2026-12-16",
+      "page": 17,
+      "position": 41,
+      "section": "公告（中缝）",
+      "issue": null,
+      "title": "公告（09-12版中缝）",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/16/content_33104.html",
+      "fetched_at": "2026-12-16T07:51:43+08:00"
+    },
+    {
       "id": "cd706607c1f6bfaf",
       "source_key": "qiushi",
       "source_name": "求是",
@@ -55,7 +2043,7 @@
       "issue": "2026/24",
       "title": "习近平：扎扎实实建设现代化产业体系",
       "url": "https://www.qstheory.cn/20261215/65fdd3892d284b498587a91a09dcf59b/c.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "3110f66d99c82a33",
@@ -69,7 +2057,7 @@
       "issue": "2026/24",
       "title": "习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
       "url": "https://www.qstheory.cn/20261215/2f26d89f7c834b9880d43852b4df78c5/c.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "d224cb9964436fde",
@@ -83,7 +2071,7 @@
       "issue": "2026/24",
       "title": "习近平出席二十国集团领导人峰会欢迎晚宴",
       "url": "https://www.qstheory.cn/20261215/3c4a7bed3d4f4f2abff0b766fffecacf/c.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "ff43e677f69817ba",
@@ -97,7 +2085,7 @@
       "issue": "2026/24",
       "title": "习近平会见法国总统马克龙",
       "url": "https://www.qstheory.cn/20261215/bf992f8e8ffa4704a6e74b54bc8ea16d/c.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "fd1101df72c882e1",
@@ -111,7 +2099,7 @@
       "issue": "2026/24",
       "title": "习近平会见英国首相伯纳姆",
       "url": "https://www.qstheory.cn/20261215/4e18ef3165144ba9b69de0ca8a0c6d27/c.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "605fd42846a0be27",
@@ -125,7 +2113,7 @@
       "issue": "2026/24",
       "title": "《求是》杂志编辑部：把握好建设现代化产业体系的方向和重点",
       "url": "https://www.qstheory.cn/20261215/666c1b9b0a5f4a859951345482ac714f/c.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "2db50919aa7c7a4a",
@@ -139,7 +2127,7 @@
       "issue": "2026/24",
       "title": "以奋发有为的精神状态做好明年经济工作",
       "url": "https://www.qstheory.cn/20261215/7c78d7e226134040b9d18559dc0aa74c/c.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "38a0a74ef2623f30",
@@ -2253,7 +4241,7 @@
       "issue": null,
       "title": "全力做好人员搜救、伤员救治等工作 最大限度减少人员伤亡 确保群众温暖过冬",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343468.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "fbe0892d7291f4b2",
@@ -2267,7 +4255,7 @@
       "issue": null,
       "title": "习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343469.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "36e9313d13f53d47",
@@ -2281,7 +4269,7 @@
       "issue": null,
       "title": "习近平会见德国总理默茨",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343470.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "60ecd1717b94b49b",
@@ -2295,7 +4283,7 @@
       "issue": null,
       "title": "习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343471.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "9f063a991bf929d4",
@@ -2309,7 +4297,7 @@
       "issue": null,
       "title": "建设合作伙伴关系 促进世界经济增长",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343472.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "b863738b27a57446",
@@ -2323,7 +4311,7 @@
       "issue": null,
       "title": "习近平致电祝贺巴罗当选连任冈比亚总统",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343473.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "65683a98aa8c6c01",
@@ -2337,7 +4325,7 @@
       "issue": null,
       "title": "习近平同塞浦路斯总统赫里斯托祖利季斯就中塞建交55周年互致贺电",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343474.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "9b93385ef6486a4b",
@@ -2351,7 +4339,7 @@
       "issue": null,
       "title": "全力投入救援救治 切实保障群众生活",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343475.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "eaf176669f859300",
@@ -2365,7 +4353,7 @@
       "issue": null,
       "title": "推动经济转型发展谋当前利长远",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343478.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "a3353f8154c68057",
@@ -2379,7 +4367,7 @@
       "issue": null,
       "title": "图片新闻",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343479.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "1b21f6dfeabd1b26",
@@ -2393,7 +4381,7 @@
       "issue": null,
       "title": "全力开展救援救助和伤员救治 千方百计保障群众安全温暖过冬",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343480.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "7b62c4a9bae4fd6b",
@@ -2407,7 +4395,7 @@
       "issue": null,
       "title": "全力抓好岁末年初安全生产工作 切实保障人民群众生命财产安全",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343481.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "a1beadfd67c90d09",
@@ -2421,7 +4409,7 @@
       "issue": null,
       "title": "向党外人士通报中央经济工作会议精神",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343482.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "a65f1338bd26ec59",
@@ -2435,7 +4423,7 @@
       "issue": null,
       "title": "中俄友好、和平与发展委员会2026年中方全体会议在京召开",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343483.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "c0d7c15a66f40c7b",
@@ -2449,7 +4437,7 @@
       "issue": null,
       "title": "中央组织部从代中央管理党费中划拨7000万元用于支持甘肃、宁夏2省区抗震救灾工作",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343484.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "50eddd8f697d79c7",
@@ -2463,7 +4451,7 @@
       "issue": null,
       "title": "印发《新时代全民国防教育大纲》",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343485.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "86fcbb6c6ab96f63",
@@ -2477,7 +4465,7 @@
       "issue": null,
       "title": "不断提升新时代全民国防教育的科学化、制度化、规范化水平",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343486.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "21a53d687264ba25",
@@ -2491,7 +4479,7 @@
       "issue": null,
       "title": "会宁5.8级地震灾区道路全部抢通",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343487.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "5e622bb774d9083a",
@@ -2505,7 +4493,7 @@
       "issue": null,
       "title": "详解2026年中央经济工作会议精神",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343488.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "195d5031cf04a6ea",
@@ -2519,7 +4507,7 @@
       "issue": null,
       "title": "存量增量政策集成发力",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343489.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "545a6fc625ba3eac",
@@ -2533,7 +4521,7 @@
       "issue": null,
       "title": "鼓励创新要从“给项目”转向“给场景”",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343491.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "3586797f247318d9",
@@ -2547,7 +4535,7 @@
       "issue": null,
       "title": "立足经济韧性看“三农”稳固",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343492.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "cd70a436735c7a72",
@@ -2561,7 +4549,7 @@
       "issue": null,
       "title": "金融助农“滴灌直达”更有效",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343493.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "801ef4adc3b9bd79",
@@ -2575,7 +4563,7 @@
       "issue": null,
       "title": "堵住“幽灵药房”监管漏洞",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343494.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "b38853ddeec271fa",
@@ -2589,7 +4577,7 @@
       "issue": null,
       "title": "文旅康养不能只靠贴标签",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343495.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "2a68f758e9e4d3c2",
@@ -2603,7 +4591,7 @@
       "issue": null,
       "title": "关口前移主动设防确保智能体安全",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343496.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "75dcd0ed120f08b5",
@@ -2617,7 +4605,7 @@
       "issue": null,
       "title": "来稿邮箱",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343497.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "8d923a3130d6e9d3",
@@ -2631,7 +4619,7 @@
       "issue": null,
       "title": "确保每粒粮食物尽其用",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343498.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "24424b77025b749e",
@@ -2645,7 +4633,7 @@
       "issue": null,
       "title": "体系化建设托稳“一老一小”",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343499.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "1fa8f992b204f515",
@@ -2659,7 +4647,7 @@
       "issue": null,
       "title": "高新技术产业生态枝繁叶茂",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343500.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "7814fb49c5a9686a",
@@ -2673,7 +4661,7 @@
       "issue": null,
       "title": "优化金融供给“接住”实体需求",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343501.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "4ac761a14188c6b5",
@@ -2687,7 +4675,7 @@
       "issue": null,
       "title": "企业境外投资别误踩涉税雷区",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343502.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "1408d0b76eaf2a5a",
@@ -2701,7 +4689,7 @@
       "issue": null,
       "title": "一家动物园的保险账",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343503.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "678a842161ca4d73",
@@ -2715,7 +4703,7 @@
       "issue": null,
       "title": "金融结对续帮扶 甜蜜山村再焕新",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343504.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "5634d000142af42d",
@@ -2729,7 +4717,7 @@
       "issue": null,
       "title": "党建引领攻难关 匠心铺就育人路",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343505.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "8aa65d635a7c8bd3",
@@ -2743,7 +4731,7 @@
       "issue": null,
       "title": "校企协同构筑育人生态 五位一体锻造水利英才",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343506.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "6be74fb42e06e514",
@@ -2757,7 +4745,7 @@
       "issue": null,
       "title": "守好城市烟火气",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343507.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "134454827e26129b",
@@ -2771,7 +4759,7 @@
       "issue": null,
       "title": "聚链聚智织就协同创新网",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343508.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "ce952dd9599abf44",
@@ -2785,7 +4773,7 @@
       "issue": null,
       "title": "从规模增长到品质跃升",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343509.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "8fc1e8f939e00458",
@@ -2799,7 +4787,7 @@
       "issue": null,
       "title": "传统产业家底焕新升级",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343510.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "a3f6ca244e8a7ebe",
@@ -2813,7 +4801,7 @@
       "issue": null,
       "title": "为“没有终点的长跑”蓄力",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343511.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "10e59296abdf64aa",
@@ -2827,7 +4815,7 @@
       "issue": null,
       "title": "将制度优势转化为高质量发展效能",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343512.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "3a35ea8169f45d4e",
@@ -2841,7 +4829,7 @@
       "issue": null,
       "title": "人工智能嵌入先进制造业的路径探索",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343513.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "6701c7a786d01341",
@@ -2855,7 +4843,7 @@
       "issue": null,
       "title": "把握“就业优先”的基本内涵和政策方向",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343514.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "bcf15f3b5e086ff9",
@@ -2869,7 +4857,7 @@
       "issue": null,
       "title": "中国经济稳有利于世界发展",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343515.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "0573208bf7bf76f4",
@@ -2883,7 +4871,7 @@
       "issue": null,
       "title": "俄罗斯新设超额利润税补财源",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343516.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "3eb9d68707c57ec6",
@@ -2897,7 +4885,7 @@
       "issue": null,
       "title": "通胀分化加剧欧洲各央行政策博弈",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343517.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "0daaf0b59ad42c39",
@@ -2911,7 +4899,7 @@
       "issue": null,
       "title": "山川入画",
       "url": "http://paper.ce.cn/pc/content/202612/15/content_343518.html",
-      "fetched_at": "2026-12-16T06:57:09+08:00"
+      "fetched_at": "2026-12-16T07:51:43+08:00"
     },
     {
       "id": "f37ef81f18ce1dab",
